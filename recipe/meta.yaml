@@ -3,7 +3,7 @@
 
 package:
   name: r-aplpack
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4454bc05cf70d5f3690b211e46b89b90a817de768b986098a3500c84f8d2664f
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
